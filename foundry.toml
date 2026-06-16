@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings = ["@openzeppelin/=lib/openzeppelin-contracts/contracts/"]
+
+[fuzz]
+runs = 600
+
+
+[rpc_endpoints]
+mainnet = "https://eth-mainnet.g.alchemy.com/v2/hI2JBC5khB2dro0BoUXNMrTN6mOa8Bn2"
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+testnet = "https://eth-mainnet.g.alchemy.com/v2/hI2JBC5khB2dro0BoUXNMrTN6mOa8Bn2"
